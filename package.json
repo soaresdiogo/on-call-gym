@@ -17,7 +17,7 @@
     "test:lab": "vitest run --project lab"
   },
   "dependencies": {
-    "@electric-sql/pglite": "0.5.16",
+    "@electric-sql/pglite": "0.6.0",
     "fastify": "5.12.8",
     "yaml": "2.9.1"
   },
@@ -25,6 +25,6 @@
     "@types/node": "24.19.2",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.1"
   }
 }
